@@ -1,1 +1,75 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+secrets/
+*.pem
+*.key
+*.pfx
 
+# AWS credentials
+.aws/
+
+# Azure configuration
+.azure/
+
+# Databricks configuration
+.databrickscfg
+.databricks/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Apache Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+temp/
+tmp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large generated datasets
+datasets/generated/
+datasets/private/
+datasets/local/
+
+# Local output files
+outputs/
