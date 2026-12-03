@@ -15,15 +15,25 @@ This document tracks daily technical learning, hands-on implementation, technica
 
 ## Learning Roadmap
 
-| Day | Learning Focus | Status |
+Six weeks, six study days per week (about 3 hours per day). Day 6 of each week is a review and mock interview.
+
+| Week | Phase | Learning Focus | Status |
+|---|---|---|---|
+| Week 1 | 01 | Modeling lifecycle, normalization, keys, ERwin, Kimball vs. Inmon vs. Data Vault | Planned |
+| Week 2 | 01 | Dimensional modeling: fact types, SCD, bridge tables, banking marts, canonical model, source-to-target mapping | Planned |
+| Week 3 | 02, 03 | Data lake and lakehouse, Medallion Architecture, Data Vault 2.0, cloud physical design | Planned |
+| Week 4 | 04 | Databricks, PySpark, Spark SQL, Delta Lake, Unity Catalog | Planned |
+| Week 5 | 05, 06 | Azure and AWS data platforms, ETL/ELT, CDC, orchestration, data quality | Planned |
+| Week 6 | 07 | Integrated banking solution, AI/ML fraud detection, governance pack, final review | Planned |
+
+## Daily Session Structure
+
+| Block | Duration | Activity |
 |---|---|---|
-| Day 1 | Data Warehouse and Dimensional Modeling | Planned |
-| Day 2 | Data Lake and Lakehouse | Planned |
-| Day 3 | Cloud Data Modeling and Medallion Architecture | Planned |
-| Day 4 | Azure Databricks, Delta Lake, and Parquet | Planned |
-| Day 5 | Azure and AWS Data Platforms | Planned |
-| Day 6 | ETL/ELT Pipelines and Data Integration | Planned |
-| Day 7 | Integrated Enterprise Banking Solution | Planned |
+| Learn | 45 min | Concepts and model design |
+| Build | 75 min | Hands-on SQL, PL/SQL, PySpark, and modeling |
+| Interview practice | 45 min | Technical and behavioral questions |
+| Review | 15 min | Notes, Git commit, and tracking file updates |
 
 ## Session 00 – Project Initialization
 
@@ -51,6 +61,22 @@ This document tracks daily technical learning, hands-on implementation, technica
 ### Implementation Status
 
 Repository initialization only. Technical implementation and testing have not yet started.
+
+---
+
+## Session 00b – Environment Setup and Repository Alignment
+
+**Date:** December 3, 2026
+
+### Activities
+
+- Created an Oracle FreeSQL account with a personal schema (Oracle AI Database 26ai).
+- Created a Databricks Free Edition workspace and verified identity.
+- Reviewed the repository and aligned documentation with the six-week plan.
+
+### Implementation Status
+
+Environments verified. Technical implementation starts in Week 1, Day 1.
 
 ---
 
