@@ -54,4 +54,6 @@ Explore modern cloud-based data storage, data warehousing, and enterprise data m
 - Apache Parquet
 - Git and GitHub
 
+## Data Privacy
 
+All datasets are synthetic. No real customer information, confidential banking data, or cloud credentials will be included.
