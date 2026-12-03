@@ -48,4 +48,6 @@ Explore and implement a modern banking lakehouse using Azure Databricks, Delta L
 - Python
 - Git and GitHub
 
+## Data Privacy
 
+All datasets are synthetic. No real customer information, confidential banking data, or cloud credentials will be included.
