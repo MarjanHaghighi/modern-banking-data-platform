@@ -39,4 +39,6 @@ Explore enterprise data modeling techniques for modern cloud-based data platform
 - SQL
 - Git and GitHub
 
+## Data Privacy
 
+All datasets are synthetic. No real customer information, confidential banking data, or cloud credentials will be included.
